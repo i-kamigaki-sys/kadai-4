@@ -64,8 +64,8 @@ http://localhost/php_kadai/login.php
 
 SQLを実行すると、以下のテストアカウントが作成されます。
 
-- **Email**: `test@example.com`
-- **Password**: `test123`
+- **Email**: `???`
+- **Password**: `???`
 
 ## ヒント
 
